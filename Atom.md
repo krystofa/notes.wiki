@@ -1,5 +1,5 @@
-Atom seems to have a problem remembering Git identity information.  Use the following:
+Atom seems to have a problem remembering Git identity information.  Use the following - not sure if it works yet:
 
-``git config --global user.name "Christopher Marshall"``
+``git config --global user.name "<name>"``
 
-``git config --global user.email "christopher.marshall@gmail.com"``
+``git config --global user.email "<email>"``
